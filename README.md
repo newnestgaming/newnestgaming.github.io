@@ -44,6 +44,11 @@ All placeholders are intentional and clearly labeled; nothing fake ships.
 The site is published from the repo `newnestgaming/newnestgaming.github.io`
 (user/org Pages — `index.html` must sit at the repo **root**).
 
+> **Important — don't lose `support.html`.** The store listings point at
+> `https://newnestgaming.github.io/support.html`. The new branded `support.html`
+> in this folder replaces the old one — make sure it goes up with the deploy or
+> the store support URL will 404.
+
 **Replace the old site via git:**
 
 ```bash

@@ -561,9 +561,46 @@ section[id] { scroll-margin-top: calc(var(--header-h) + 12px); }
 }
 .contact-mail:hover { color: var(--gold); }
 .contact-alt {
-  margin-top: 30px;
+  margin-top: 26px;
   font-size: 15px; color: var(--faint);
 }
+.contact-alt + .contact-alt { margin-top: 8px; }
+.inline-link {
+  color: var(--muted);
+  text-underline-offset: 3px;
+}
+.inline-link:hover { color: var(--gold); }
+
+/* ============================================================
+   SUPPORT PAGE
+   ============================================================ */
+.support { padding-top: calc(var(--header-h) + clamp(64px, 9vh, 110px)); }
+.support-lede {
+  font-size: clamp(19px, 1.9vw, 23px);
+  color: var(--cream);
+  max-width: 56ch;
+  margin-bottom: 34px;
+}
+.support-tips { margin-top: 46px; max-width: 60ch; }
+.support-h2 {
+  font-family: var(--font-pixel); font-weight: 400;
+  font-size: 26px; letter-spacing: .1em;
+  color: var(--gold); text-transform: uppercase;
+  margin-bottom: 12px;
+}
+.support-tips > p { color: var(--muted); margin-bottom: 14px; }
+.tip-list li {
+  display: flex; gap: 14px; align-items: baseline;
+  padding: 12px 0;
+  border-bottom: 1px dashed var(--line);
+  color: var(--cream); font-size: 16px;
+}
+.tip-num {
+  font-family: var(--font-pixel); font-size: 18px;
+  color: var(--gold); flex: none;
+}
+.support-meta { margin-top: 40px; color: var(--muted); max-width: 60ch; }
+.support-back { margin-top: 20px; }
 
 /* ============================================================
    FOOTER

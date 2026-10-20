@@ -88,21 +88,24 @@
 
   /* ---------- footer easter egg: click the nest, get a damage number ---------- */
   const nest = document.getElementById("nestEgg");
-  const hits = [1, 3, 5, 7, 9, 12, 19, 24];
-  let i = 0;
-  nest.addEventListener("click", (e) => {
-    if (reduceMotion) return;
-    const n = hits[i++ % hits.length];
-    const el = document.createElement("span");
-    el.className = "dmg-float";
-    el.textContent = String(n);
-    const r = nest.getBoundingClientRect();
-    el.style.left = r.left + r.width / 2 + (Math.random() * 40 - 20) + "px";
-    el.style.top = r.top - 10 + "px";
-    document.body.appendChild(el);
-    el.addEventListener("animationend", () => el.remove());
-  });
+  if (nest) {
+    const hits = [1, 3, 5, 7, 9, 12, 19, 24];
+    let i = 0;
+    nest.addEventListener("click", () => {
+      if (reduceMotion) return;
+      const n = hits[i++ % hits.length];
+      const el = document.createElement("span");
+      el.className = "dmg-float";
+      el.textContent = String(n);
+      const r = nest.getBoundingClientRect();
+      el.style.left = r.left + r.width / 2 + (Math.random() * 40 - 20) + "px";
+      el.style.top = r.top - 10 + "px";
+      document.body.appendChild(el);
+      el.addEventListener("animationend", () => el.remove());
+    });
+  }
 
   /* ---------- year ---------- */
-  document.getElementById("year").textContent = new Date().getFullYear();
+  const yearEl = document.getElementById("year");
+  if (yearEl) yearEl.textContent = new Date().getFullYear();
 })();
