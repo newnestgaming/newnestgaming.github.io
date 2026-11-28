@@ -603,6 +603,51 @@ section[id] { scroll-margin-top: calc(var(--header-h) + 12px); }
 .support-back { margin-top: 20px; }
 
 /* ============================================================
+   PRIVACY POLICY PAGE (reuses .support layout)
+   ============================================================ */
+.policy-updated {
+  font-family: var(--font-pixel); font-size: 20px;
+  letter-spacing: .08em; color: var(--muted);
+  margin-bottom: 26px;
+}
+.policy-body { max-width: 68ch; }
+.policy-body section { margin-top: 44px; }
+.policy-body p,
+.policy-body li { color: var(--muted); font-size: 17px; line-height: 1.7; }
+.policy-body p + p { margin-top: 12px; }
+.policy-body strong { color: var(--cream); font-weight: 600; }
+.policy-body ul { margin-top: 12px; }
+.policy-body ul li {
+  padding: 10px 0 10px 22px;
+  border-bottom: 1px dashed var(--line);
+  position: relative;
+}
+.policy-body ul li::before {
+  content: "»"; position: absolute; left: 0;
+  font-family: var(--font-pixel); color: var(--gold);
+}
+.policy-body a { color: var(--cream); text-decoration: underline; text-underline-offset: 3px; }
+.policy-body a:hover { color: var(--gold); }
+.policy-table { width: 100%; border-collapse: collapse; margin-top: 14px; font-size: 16px; }
+.policy-table th,
+.policy-table td {
+  text-align: left; vertical-align: top;
+  padding: 12px 12px 12px 0;
+  border-bottom: 1px dashed var(--line);
+  color: var(--muted); line-height: 1.55;
+}
+.policy-table th {
+  font-family: var(--font-pixel); font-weight: 400; font-size: 18px;
+  letter-spacing: .08em; text-transform: uppercase; color: var(--gold);
+}
+.policy-table td:first-child { color: var(--cream); white-space: nowrap; }
+@media (max-width: 620px) {
+  .policy-table thead { display: none; }
+  .policy-table tr { display: block; padding: 10px 0; border-bottom: 1px dashed var(--line); }
+  .policy-table td { display: block; border: 0; padding: 4px 0; }
+}
+
+/* ============================================================
    FOOTER
    ============================================================ */
 .site-footer {
